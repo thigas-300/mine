@@ -1,0 +1,2 @@
+# mine
+minecraft server
